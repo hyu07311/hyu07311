@@ -5,7 +5,7 @@ Hi! I'm **Hwang Yu** 👋 — a robot software engineer who tests robots against
 | 프로젝트 | 내용 | 핵심 결과 |
 |---|---|---|
 | **[SCAR](https://github.com/hyu07311/SCAR)** | 비정형 계단 자율 청소 로봇 (졸업작품 · 3인 팀) | 단차 17cm 등반 성공률 **93.3%** · 한국지능로봇경진대회 우수상 |
-| **[turtlebot3](https://github.com/hyu07311/turtlebot3)** | TurtleBot3 + OpenMANIPULATOR-X 캔 수거 로봇, 14단계 시나리오 통합 | 실기 시나리오 완주 |
+| **[canbot](https://github.com/hyu07311/canbot)** | TurtleBot3 + OpenMANIPULATOR-X 캔 수거 로봇, 14단계 시나리오 통합 | 실기 시나리오 완주 |
 | **[omy-motion-planner](https://github.com/hyu07311/omy-motion-planner)** | 6축 로봇팔 IK · RRT-Connect C++ 구현 | IK **254.9 → 0.35 ms (약 730배)** |
 | **[dynamixel-motor-monitor](https://github.com/hyu07311/dynamixel-motor-monitor)** | SDK 없이 Protocol 2.0 · CRC-16을 직접 구현한 C# 모터 툴 | MX-64 실기 검증 |
 
