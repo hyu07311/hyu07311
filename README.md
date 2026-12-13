@@ -1,5 +1,3 @@
-## 황유 · Robot SW Engineer
-
 Hi! I'm **Hwang Yu** 👋 — a robot software engineer who tests robots against real scenarios and **finds root causes through experimental data**.
 
 ### 🤖 Projects
