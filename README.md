@@ -1,8 +1,8 @@
 ## 황유 · Robot SW Engineer
 
-시나리오대로 로봇을 시험하고, **실험 데이터로 문제의 원인을 찾는** 로봇 SW 엔지니어입니다.
+A robot software engineer who tests robots against real scenarios and **finds root causes through experimental data**.
 
-### Projects
+### 🤖 Projects
 
 | 프로젝트 | 내용 | 핵심 결과 |
 |---|---|---|
@@ -11,7 +11,7 @@
 | **[omy-motion-planner](https://github.com/hyu07311/omy-motion-planner)** | 6축 로봇팔 IK · RRT-Connect C++ 구현 | IK **254.9 → 0.35 ms (약 730배)** |
 | **[dynamixel-motor-monitor](https://github.com/hyu07311/dynamixel-motor-monitor)** | SDK 없이 Protocol 2.0 · CRC-16을 직접 구현한 C# 모터 툴 | MX-64 실기 검증 |
 
-### Tech Stack
+### 🛠️ Tech Stack
 
 | 분야 | 기술 |
 |---|---|
@@ -20,6 +20,6 @@
 | **Embedded · OS** | <img src="https://img.shields.io/badge/OpenCR_·_Dynamixel-2B2B2B?style=flat-square" alt="OpenCR · Dynamixel"> <img src="https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA Jetson"> <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu"> |
 | **Vision** | <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLOv8"> <img src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="TensorRT"> |
 
-### Contact
+### 📫 Contact
 
 <a href="mailto:yuhwang.hy@gmail.com"><img src="https://img.shields.io/badge/Gmail-yuhwang.hy@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
